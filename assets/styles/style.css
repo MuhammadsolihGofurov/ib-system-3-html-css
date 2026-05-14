@@ -1,0 +1,299 @@
+@font-face {
+    font-family: 'font';
+    src: url('/assets/fonts/font.otf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: 'font', sans-serif;
+    scroll-behavior: smooth;
+}
+
+header h1 {
+    font-family: 'font', sans-serif;
+}
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    max-width: 860px;
+    margin: 0 auto;
+    padding:0 20px;
+}
+
+@media screen and (min-width:880px){
+    .container{
+        padding: 0;
+    }
+}
+
+header{
+    padding: 10px 0;
+}
+
+header .wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    background-color: #3e444e;
+    color: #ffffff;          
+    padding: 5px 15px;
+    font-size: 24px;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+header ul li a:hover {
+    color: #000;
+}
+
+/* === main banner section ===  */
+.main__banner--container{
+    max-width: 1280px;
+    margin: 0 auto;
+    height: 600px;
+}
+.main__banner--container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+/* === main banner section ===  */
+/* === about section ===  */
+.container-small {
+    max-width: 528px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+#about {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    color: #3e444e;
+    margin-bottom: 60px;
+    display: table;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 1px;
+    background-color: #383E45;
+    margin-top: 10px;
+}
+
+.profile-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+    gap: 30px;
+}
+
+.profile-image img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-info h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #383E45;
+}
+
+.profile-info p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #383E45;
+}
+
+@media screen and (min-width: 576px) {
+    .profile-content {
+        flex-direction: row; 
+    }
+}
+
+@media screen and (min-width: 880px) {
+    .container-small {
+        padding: 0;
+    }
+}
+/* === about section ===  */
+/* === card section ===  */
+#bicycle {
+    padding: 80px 0;
+}
+
+.bicycle .section-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    color: #383E45;
+    margin-bottom: 60px;
+    display: table;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.bicycle .section-title::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 1px;
+    background-color: #383E45;
+    margin-top: 10px;
+}
+
+.bicycle-list {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    gap: 30px;
+}
+
+.bicycle-item {
+    text-align: center;
+    width: 100%;
+}
+
+.bicycle-item img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.bicycle-item h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #383E45;
+}
+
+.bicycle-item p {
+    font-size: 14px;
+    color: #383E45;
+}
+
+
+@media screen and (min-width: 769px) {
+    .bicycle-list {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .bicycle-item {
+        flex: 1; 
+        max-width: none;
+        margin-bottom: 0;
+        max-width: 400px;
+    }
+}
+/* === card section ===  */
+
+/* === footer ===  */
+footer p{
+    text-align: center; 
+    font-size: 8px;
+    color: #383E45;
+    padding: 0 0 10px 0;
+}
+/* === footer ===  */
+
+/* === bicycle details ===*/
+.bicycle-detail {
+    padding: 0 0 80px 0;
+}
+
+.detail-image {
+    margin-bottom: 30px;
+    height: 228px;
+}
+
+.detail-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.detail-content h2 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #383E45;
+    margin-bottom: 25px;
+}
+
+.detail-content .text-group p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #383E45;
+    margin-bottom: 20px;
+}
+
+.back-to-home {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.back-to-home a {
+    font-size: 14px;
+    color: #383E45;
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+
+.back-to-home a:hover {
+    opacity: 0.7;
+}
+
+@media screen and (min-width: 769px) {
+    .bicycle-detail {
+        padding: 0 0 100px 0;
+    }
+
+    .detail-image {
+        height: 568px;
+    }
+
+    .detail-content{
+        padding: 0 30px;
+    }
+    
+    .detail-content h2 {
+        font-size: 22px;
+    }
+}
+/* === bicycle details ===*/
